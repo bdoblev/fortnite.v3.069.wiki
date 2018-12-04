@@ -1,0 +1,1 @@
+Pong game controlled by four potentiometers connected to an Arduino Uno.
